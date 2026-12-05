@@ -1,6 +1,6 @@
 # LMU Wheel Switcher
 
-Un utilitaire gratuit pour **Le Mans Ultimate** qui permet de changer de volant ou de roue (Fanatec GT3, LMP hybride, etc.) en un clic, sans éditer de fichier à la main.
+Un utilitaire gratuit pour **Le Mans Ultimate** qui permet de changer de volant/roue (GT3, LMP hybride, etc.) en un clic, sans éditer de fichier à la main.
 
 ![Icône](icon.png)
 
