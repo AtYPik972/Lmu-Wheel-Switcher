@@ -1,6 +1,7 @@
 # LMU Wheel Switcher
 
 A free utility for Le Mans Ultimate that lets you switch between wheels (GT3, hybrid LMP, etc.) in one click, without editing any files by hand.
+
 Un utilitaire gratuit pour **Le Mans Ultimate** qui permet de changer de volant/roue (GT3, LMP hybride, etc.) en un clic, sans éditer de fichier à la main.
 
 ![Icône](icon.png)
