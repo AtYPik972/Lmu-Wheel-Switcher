@@ -6,7 +6,7 @@ Un utilitaire gratuit pour **Le Mans Ultimate** qui permet de changer de volant/
 
 ![Icône](icon.png)
 
-![LMU Wheel Switcher](images/capture.png)
+![LMU Wheel Switcher](capture.png)
 
 ## Fonctionnalités
 
